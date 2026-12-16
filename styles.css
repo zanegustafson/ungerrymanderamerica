@@ -1254,62 +1254,6 @@ ul { list-style: none; }
 .support-btn--venmo   { background: #008CFF; color: #fff; }
 .support-btn--paypal  { background: #003087; color: #fff; }
 .support-btn--book    { background: var(--color-primary); color: #fff; }
-.support-btn--merch   { background: var(--color-secondary); color: var(--color-primary); }
-
-/* ===========================
-   Merch Section
-   =========================== */
-.merch-grid {
-    display: grid;
-    grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
-    gap: 24px;
-}
-
-.merch-card {
-    background: var(--color-white);
-    border-radius: var(--radius-lg);
-    overflow: hidden;
-    box-shadow: var(--shadow-sm);
-    text-align: center;
-    transition: box-shadow 0.2s, transform 0.2s;
-}
-
-.merch-card:hover { box-shadow: var(--shadow-md); transform: translateY(-2px); }
-
-.merch-card__img {
-    width: 100%;
-    aspect-ratio: 1;
-    object-fit: cover;
-    background: var(--color-accent-dark);
-}
-
-.merch-card__img-placeholder {
-    width: 100%;
-    aspect-ratio: 1;
-    background: var(--color-accent-dark);
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    font-size: 36px;
-}
-
-.merch-card__body {
-    padding: 16px;
-}
-
-.merch-card__name {
-    font-family: var(--font-heading);
-    font-size: 15px;
-    font-weight: 700;
-    color: var(--color-text);
-    margin-bottom: 4px;
-}
-
-.merch-card__price {
-    font-family: var(--font-body);
-    font-size: 14px;
-    color: var(--color-text-muted);
-}
 
 /* ===========================
    Book Feature
@@ -1875,9 +1819,8 @@ ul { list-style: none; }
 /* Row 1: three cards each spanning 2 of 6 columns */
 .support-tier { grid-column: span 2; }
 
-/* Row 2: two cards, offset so they center under the row above */
-.support-tier--book  { grid-column: 2 / span 2; }
-.support-tier--merch { grid-column: 4 / span 2; }
+/* Row 2: one card, centered under the row above */
+.support-tier--book  { grid-column: 3 / span 2; }
 
 .support-tier {
     border-radius: var(--radius-lg);
@@ -1895,7 +1838,6 @@ ul { list-style: none; }
 .support-tier--paypal   { background: #003087; }
 .support-tier--venmo    { background: #008CFF; }
 .support-tier--book     { background: var(--color-primary); }
-.support-tier--merch    { background: var(--color-secondary); }
 
 .support-tier__name {
     font-family: var(--font-heading);
@@ -1903,9 +1845,6 @@ ul { list-style: none; }
     font-weight: 700;
     color: var(--color-white);
 }
-
-/* Merch card is yellow, so its text/button use dark ink */
-.support-tier--merch .support-tier__name { color: var(--color-primary); }
 
 /* White button that sits on the colored card */
 .support-tier__btn {
@@ -1918,8 +1857,7 @@ ul { list-style: none; }
 @media (max-width: 720px) {
     .support-grid { grid-template-columns: repeat(2, 1fr); }
     .support-tier,
-    .support-tier--book,
-    .support-tier--merch { grid-column: auto; }
+    .support-tier--book { grid-column: auto; }
 }
 
 @media (max-width: 460px) {
@@ -2066,10 +2004,6 @@ ul { list-style: none; }
         margin-right: auto;
     }
 
-    .merch-grid {
-        grid-template-columns: 1fr 1fr;
-    }
-
     .about-home {
         grid-template-columns: 1fr;
     }
@@ -2100,7 +2034,6 @@ ul { list-style: none; }
 }
 
 @media (max-width: 480px) {
-    .merch-grid { grid-template-columns: 1fr; max-width: 320px; margin: 0 auto; }
     .footer-inner { grid-template-columns: 1fr; gap: 28px; }
     .footer-bottom { flex-direction: column; text-align: center; }
 }

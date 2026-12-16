@@ -1,0 +1,4 @@
+                        <a href="https://ungerrymander-america.myshopify.com/" target="_blank" rel="noopener" class="support-btn support-btn--merch">
+                            <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M6 2 3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4H6zm.25 2h11.5l1.5 2H4.75l1.5-2zM5 8h14v12H5V8zm4 2a3 3 0 0 0 6 0h-2a1 1 0 0 1-2 0H9z"/></svg>
+                            Shop Merch
+                        </a>

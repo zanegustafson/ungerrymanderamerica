@@ -1,0 +1,33 @@
+        <!-- MERCH SECTION -->
+        <section class="section" id="merch">
+            <div class="section-inner">
+                <div class="section-header">
+                    <h2 class="section-title">Merch</h2>
+                    <a href="https://ungerrymander-america.myshopify.com/" target="_blank" rel="noopener" class="section-link">Visit the store &rarr;</a>
+                </div>
+                <div class="merch-grid">
+                    <a href="https://ungerrymander-america.myshopify.com/products/vintage-corduroy-cap" target="_blank" rel="noopener" class="merch-card">
+                        <img src="https://ungerrymander-america.myshopify.com/cdn/shop/files/vintage-corduroy-cap-black-front-6a7ab8c143115.jpg?v=1786427607&width=480" alt="Democracy Hat" class="merch-card__img">
+                        <div class="merch-card__body">
+                            <p class="merch-card__name">Democracy Hat</p>
+                            <p class="merch-card__price">$30.00</p>
+                        </div>
+                    </a>
+                    <a href="https://ungerrymander-america.myshopify.com/products/ungerrymander-america-map-mug" target="_blank" rel="noopener" class="merch-card">
+                        <img src="https://ungerrymander-america.myshopify.com/cdn/shop/files/white-glossy-mug-white-11-oz-handle-on-left-6a7671a7b330d.jpg?v=1786147269&width=480" alt="Ungerrymander America Map Mug" class="merch-card__img">
+                        <div class="merch-card__body">
+                            <p class="merch-card__name">Ungerrymander America Map Mug</p>
+                            <p class="merch-card__price">$12.00</p>
+                        </div>
+                    </a>
+                    <a href="https://ungerrymander-america.myshopify.com/products/read-rise-resist-black-glossy-mug" target="_blank" rel="noopener" class="merch-card">
+                        <img src="https://cdn.shopify.com/s/files/1/0704/3658/5515/files/black-glossy-mug-black-11-oz-handle-on-left-6aa82c517935c.jpg?width=480" alt="Read Rise Resist Black Glossy Mug" class="merch-card__img">
+                        <div class="merch-card__body">
+                            <p class="merch-card__name">Read Rise Resist Black Glossy Mug</p>
+                            <p class="merch-card__price">$13.00</p>
+                        </div>
+                    </a>
+                </div>
+            </div>
+        </section>
+

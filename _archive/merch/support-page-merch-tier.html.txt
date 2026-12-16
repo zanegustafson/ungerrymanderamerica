@@ -1,0 +1,4 @@
+                    <div class="support-tier support-tier--merch">
+                        <p class="support-tier__name">🛍️ Merch</p>
+                        <a href="https://ungerrymander-america.myshopify.com/" target="_blank" rel="noopener" class="btn support-tier__btn">Shop Merch &rarr;</a>
+                    </div>

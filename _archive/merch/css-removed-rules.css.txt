@@ -1,0 +1,78 @@
+/* ---- home Shop Merch button color ---- */
+.support-btn--merch   { background: var(--color-secondary); color: var(--color-primary); }
+
+/* ---- Merch Section block (.merch-grid, .merch-card*) ---- */
+/* ===========================
+   Merch Section
+   =========================== */
+.merch-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+    gap: 24px;
+}
+
+.merch-card {
+    background: var(--color-white);
+    border-radius: var(--radius-lg);
+    overflow: hidden;
+    box-shadow: var(--shadow-sm);
+    text-align: center;
+    transition: box-shadow 0.2s, transform 0.2s;
+}
+
+.merch-card:hover { box-shadow: var(--shadow-md); transform: translateY(-2px); }
+
+.merch-card__img {
+    width: 100%;
+    aspect-ratio: 1;
+    object-fit: cover;
+    background: var(--color-accent-dark);
+}
+
+.merch-card__img-placeholder {
+    width: 100%;
+    aspect-ratio: 1;
+    background: var(--color-accent-dark);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 36px;
+}
+
+.merch-card__body {
+    padding: 16px;
+}
+
+.merch-card__name {
+    font-family: var(--font-heading);
+    font-size: 15px;
+    font-weight: 700;
+    color: var(--color-text);
+    margin-bottom: 4px;
+}
+
+.merch-card__price {
+    font-family: var(--font-body);
+    font-size: 14px;
+    color: var(--color-text-muted);
+}
+
+/* ---- support tier placement (desktop) ---- */
+.support-tier--merch { grid-column: 4 / span 2; }
+
+/* ---- support tier background ---- */
+.support-tier--merch    { background: var(--color-secondary); }
+
+/* ---- support tier text color ---- */
+/* Merch card is yellow, so its text/button use dark ink */
+.support-tier--merch .support-tier__name { color: var(--color-primary); }
+
+/* ---- merch-grid tablet rule ---- */
+    .merch-grid {
+        grid-template-columns: 1fr 1fr;
+    }
+
+/* ---- merch-grid phone rule ---- */
+    .merch-grid { grid-template-columns: 1fr; max-width: 320px; margin: 0 auto; }
+
+/* ---- mobile reset selector: '.support-tier--merch' was listed with .support-tier, .support-tier--book in the max-width:720px rule ---- */

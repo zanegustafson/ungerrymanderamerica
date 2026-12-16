@@ -1,0 +1,14 @@
+<!DOCTYPE html>
+<html lang="en-US">
+<head>
+    <meta charset="utf-8">
+    <title>Redirecting - Ungerrymander America</title>
+    <meta name="robots" content="noindex">
+    <link rel="canonical" href="https://ungerrymanderamerica.com/merch/">
+    <meta http-equiv="refresh" content="0; url=/merch/">
+    <script>window.location.replace('/merch/');</script>
+</head>
+<body>
+    <p>This page has moved. If you are not redirected automatically, <a href="/merch/">continue here</a>.</p>
+</body>
+</html>
